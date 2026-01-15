@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Marketplace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Virtual Marketplace - Career guidance for individuals and complete business & marketing solutions.">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: #222;
+    }
+
+    header {
+      background: #0f0f0f;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    section.light {
+      background: #f5f5f5;
+    }
+
+    h1, h2, h3, h4 {
+      margin-bottom: 15px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .cta {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* WhatsApp Floating Button */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #fff;
+      padding: 15px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Virtual Marketplace</h1>
+  <p>Your bridge between talent, opportunity, and business growth</p>
+</header>
+
+<section>
+  <h2>For Individuals</h2>
+
+  <p>
+    We help you reach where you truly belong — with the right guidance, clear direction,
+    and a focused approach to place you in your dream company.
+  </p>
+
+  <p>
+    With the help of our strong professional network, we guide you step-by-step on how
+    to make the right move in today’s highly competitive employment market.
+  </p>
+
+  <p>
+    Our approach is built around personal branding and identifying exactly where real
+    opportunities exist — because right timing, right skill, right approach, and right
+    opportunity matter the most.
+  </p>
+
+  <p>
+    <strong>Most importantly, we do not charge any money to place you in a company.</strong>
+    Our focus is guidance, positioning, and long-term career growth.
+  </p>
+</section>
+
+<section class="light">
+  <h2>For Businesses</h2>
+
+  <p>
+    We provide complete marketing and business growth solutions to help businesses stay
+    competitive, visible, and scalable.
+  </p>
+
+  <h3>Digital Marketing</h3>
+  <ul>
+    <li>Content creation</li>
+    <li>Advertising</li>
+    <li>Promotion</li>
+    <li>Branding</li>
+    <li>Strong online presence</li>
+  </ul>
+
+  <h3>Business Development Consulting</h3>
+  <p>
+    We help optimize business processes for faster execution and stronger competitiveness
+    in the market.
+  </p>
+
+  <p>
+    From business registration to growth, scaling, and even winding up operations with
+    minimal loss, we provide practical and experience-driven guidance.
+  </p>
+
+  <h4>Research-Based Decision Making</h4>
+  <p>
+    At the business development stage, we provide research and data-backed insights to
+    help you decide whether taking the next step is the right move.
+  </p>
+</section>
+
+<section class="cta">
+  <h2>Let’s Build the Right Move</h2>
+  <p>Connect with us directly on WhatsApp and take the next step with confidence.</p>
+  <p><strong>WhatsApp: 8688886906</strong></p>
+</section>
+
+<footer>
+  <p>© Virtual Marketplace. All rights reserved.</p>
+  <a href="blog.html">Read Our Blog</a>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918688886906" target="_blank">
+  WhatsApp
+</a>
+
+</body>
+</html>
